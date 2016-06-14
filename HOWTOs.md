@@ -1,7 +1,7 @@
 BioRuby HOWTOs
 --------------
 
-HOWTOs translated from [BioPerl HOWTOs](http://www.bioperl.org/wiki/HOWTOs):
+HOWTOs translated from [BioPerl HOWTOs](http://bioperl.org/howtos/Beginners_HOWTO.html):
 
 [[Beginners HOWTO|HOWTO:Beginners]]
 An introduction to [[BioRuby|BioRuby]], including reading and writing sequence files, running and parsing [[BLAST|BLAST]], retrieving from databases, and more.
