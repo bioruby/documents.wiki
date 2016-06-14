@@ -18,10 +18,10 @@ What you're looking at. This site is intended to accumulate general documentatio
 Old wiki site at dev.bioruby.org
 --------------------------------
 
-The following resources will be migrated into this wiki site, hopefully.
+The following resources was migrated into this wiki site, hopefully.
 
--   [<http://dev.bioruby.org/en/>](https://web.archive.org/web/*/http://dev.bioruby.org/en/) English version
--   [<http://dev.bioruby.org/ja/>](https://web.archive.org/web/*/http://dev.bioruby.org/ja/) Japanese version
+-   https://web.archive.org/web/*/http://dev.bioruby.org/en/ English version
+-   https://web.archive.org/web/*/http://dev.bioruby.org/ja/ Japanese version
 
 API documentation
 -----------------
