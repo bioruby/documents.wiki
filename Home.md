@@ -32,8 +32,6 @@ General information
 Documentation
 -------------
 
-[[thumb|BioRuby on Rails|File:Bioruby_shell_on_rails.png]]
-
 -   [[BioRubyOnRails|BioRubyOnRails]]
 -   [[Tutorial|Tutorial]]
 -   [[HOWTOs|HOWTOs]]
