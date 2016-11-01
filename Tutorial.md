@@ -1,3 +1,3 @@
-**A rendered version of the Tutorial is [here](http://thebird.nl/bioruby/Tutorial.rd.html)** (someone have another link from bioruby.org?)
+**A rendered version of the Tutorial is [here](http://bioruby.org/doc/Tutorial.rd.html).**
 
-**The latest version of the tutorial is [here](https://raw.github.com/bioruby/bioruby/master/doc/Tutorial.rd.html), or in the distribution as ./doc/Tutorial.rd.html.**
+**The latest version of the tutorial is [here](https://github.com/bioruby/documents/blob/master/Tutorial.md).**
